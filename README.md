@@ -1,7 +1,7 @@
 # Radar Cascavel v1.0
 
 Radar de notícias focado em **Cascavel (PR)**, derivado do Radar SC — O Catarina. Coleta pautas do Google News, classifica por geografia e categoria editorial, e gera rascunhos de matéria com IA (Gemini) na aba Produção.
-
+ 
 ## Rotas principais
 
 - `/` — início simplificado
