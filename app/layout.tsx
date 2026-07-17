@@ -34,7 +34,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                       Sair
                     </a>
                   ) : null}
-                  <ManualCollectButton variant="header" />
+                  <ManualCollectButton variant="header" showHeavy />
                 </div>
               </div>
               <MainNav />
