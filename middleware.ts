@@ -3,11 +3,17 @@ import { NextRequest, NextResponse } from 'next/server';
 const RADAR_SESSION_COOKIE = 'radar_session';
 
 function isLoginRequired() {
-  return process.env.RADAR_REQUIRE_LOGIN === 'true' || process.env.RADAR_MODE === 'private';
+  // Radar aberto: login desativado.
+  // Para reativar, troque o retorno por:
+  //   return process.env.RADAR_REQUIRE_LOGIN === 'true';
+  return false;
 }
 
 function isEditorialLoginRequired() {
-  return process.env.RADAR_PROTECT_EDITORIAL !== 'false';
+  // Área de redação aberta: sem proteção por senha.
+  // Para proteger, troque o retorno por:
+  //   return process.env.RADAR_PROTECT_EDITORIAL === 'true';
+  return false;
 }
 
 function expectedToken() {

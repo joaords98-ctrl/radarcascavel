@@ -5,11 +5,17 @@ export function normalizeRadarSecret(value: string) {
 }
 
 export function isRadarLoginRequired() {
-  return process.env.RADAR_REQUIRE_LOGIN === 'true' || process.env.RADAR_MODE === 'private';
+  // Radar aberto: login desativado.
+  // Para reativar, troque o retorno por:
+  //   return process.env.RADAR_REQUIRE_LOGIN === 'true';
+  return false;
 }
 
 export function isRadarEditorialLoginRequired() {
-  return process.env.RADAR_PROTECT_EDITORIAL !== 'false';
+  // Área de redação aberta: sem proteção por senha.
+  // Para proteger, troque o retorno por:
+  //   return process.env.RADAR_PROTECT_EDITORIAL === 'true';
+  return false;
 }
 
 export function getRadarSessionToken() {
