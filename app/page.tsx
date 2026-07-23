@@ -7,8 +7,8 @@ import { formatRecentWindowLabel, getRecentCutoffIso } from '@/lib/recent';
 import { buildStoryGroups } from '@/lib/storyGroups';
 import { formatBrazilDateTimeWithZone } from '@/lib/date';
 
-const cityFilters = ['Joinville', 'Florianópolis', 'Blumenau', 'Itajaí', 'Chapecó', 'Criciúma', 'Lages', 'Balneário Camboriú'];
-const regionFilters = ['Oeste', 'Sul', 'Norte', 'Vale do Itajaí', 'Litoral Norte', 'Grande Florianópolis'];
+const cityFilters = ['Cascavel', 'Toledo', 'Foz do Iguaçu', 'Marechal Cândido Rondon', 'Medianeira', 'Corbélia', 'Céu Azul', 'Catanduvas'];
+const regionFilters = ['Oeste', 'Sudoeste', 'Noroeste', 'Norte', 'Campos Gerais', 'RMC'];
 
 export const dynamic = 'force-dynamic';
 
@@ -93,7 +93,7 @@ export default async function Home() {
 
       <section className="mt-5 grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
         <ActionCard label="1º passo" title="Abrir clipping" text="Resumo do dia, fontes, cidades quentes e pautas que ainda não viraram publicação." href="/clipping?hours=24&sort=potencial" tone="dark" />
-        <ActionCard label="2º passo" title="Buscar notícia específica" text="Digite cidade, rodovia, tema ou frase da notícia para caçar pauta em SC." href="/radar" tone="green" />
+        <ActionCard label="2º passo" title="Buscar notícia específica" text="Digite cidade, rodovia, tema ou frase da notícia para caçar pauta em Cascavel e região." href="/radar" tone="green" />
         <ActionCard label="3º passo" title="Fila de produção" text="Veja só as pautas que você separou para publicar, com status e botões de produção." href="/production" tone="blue" />
         <ActionCard label="4º passo" title="Instagram agora" text="Veja o que rende Reels, Feed ou Story, com score de potencial para redes." href="/instagram?hours=24&sort=instagram" tone="pink" />
       </section>

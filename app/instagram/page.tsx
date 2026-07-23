@@ -8,8 +8,8 @@ import { instagramPotentialForItem, suggestedInstagramFormatForItem } from '@/li
 
 export const dynamic = 'force-dynamic';
 
-const cityFilters = ['Joinville', 'Florianópolis', 'Blumenau', 'Itajaí', 'Chapecó', 'Criciúma', 'Lages', 'Balneário Camboriú'];
-const regionFilters = ['Oeste', 'Sul', 'Norte', 'Vale do Itajaí', 'Litoral Norte', 'Grande Florianópolis'];
+const cityFilters = ['Cascavel', 'Toledo', 'Foz do Iguaçu', 'Marechal Cândido Rondon', 'Medianeira', 'Corbélia', 'Céu Azul', 'Catanduvas'];
+const regionFilters = ['Oeste', 'Sudoeste', 'Noroeste', 'Norte', 'Campos Gerais', 'RMC'];
 const topicFilters = ['Trânsito/Rodovias', 'Política', 'Serviços Públicos', 'Defesa Civil', 'Economia', 'Segurança Pública'];
 const formatFilters = ['reels', 'feed', 'story', 'carrossel', 'monitorar'] as const;
 

@@ -35,8 +35,8 @@ type Result = {
   items?: ActiveSearchItem[];
 };
 
-const cities = ['', 'Joinville', 'Florianópolis', 'Blumenau', 'Itajaí', 'Chapecó', 'Criciúma', 'Lages', 'Balneário Camboriú', 'Brusque', 'São José', 'Palhoça', 'Jaraguá do Sul'];
-const regions = ['', 'Oeste', 'Meio-Oeste', 'Sul', 'Norte', 'Vale do Itajaí', 'Litoral Norte', 'Grande Florianópolis', 'Serra'];
+const cities = ['', 'Cascavel', 'Toledo', 'Foz do Iguaçu', 'Marechal Cândido Rondon', 'Medianeira', 'Palotina', 'Assis Chateaubriand', 'Guaíra', 'Corbélia', 'Cafelândia', 'Céu Azul', 'Catanduvas', 'Guaraniaçu', 'Santa Tereza do Oeste'];
+const regions = ['', 'Oeste', 'Sudoeste', 'Noroeste', 'Norte', 'Campos Gerais', 'Centro-Sul', 'RMC', 'Litoral'];
 const topics = ['', 'Geral', 'Escândalos/Denúncias', 'Dinheiro Público', 'Trânsito/Rodovias', 'Política', 'Serviços Públicos', 'Defesa Civil', 'Economia', 'Causa Animal', 'Segurança Pública'];
 
 const defaultQuickSearches = [

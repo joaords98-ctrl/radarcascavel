@@ -148,7 +148,7 @@ export function ManualCollectButton({ variant = 'inline', showHeavy = false }: P
         ) : null}
       </div>
       <p className="text-left text-[11px] font-semibold text-zinc-500 sm:max-w-md sm:text-right">
-        Rápida: uso normal. Pesada: área de redação com login.
+        Rápida: uso normal. Pesada: varre todas as buscas (demora mais).
       </p>
       {message ? <p className="text-left text-xs font-semibold text-emerald-700 sm:max-w-md sm:text-right">{message}</p> : null}
       {error ? <p className="text-left text-xs font-semibold text-red-700 sm:max-w-md sm:text-right">{error}</p> : null}
